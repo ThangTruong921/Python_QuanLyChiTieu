@@ -1,0 +1,360 @@
+[
+  {
+    "aliases": [
+      "winmart",
+      "winmart+",
+      "win mart",
+      "win commerce",
+      "wincommerce",
+      "cong ty tnhh wincommerce",
+      "cty tnhh wincommerce"
+    ],
+    "canonical_name": "WinMart",
+    "default_category": "food"
+  },
+  {
+    "aliases": [
+      "coopmart",
+      "co opmart",
+      "co.opmart",
+      "saigon co op",
+      "sai gon co op"
+    ],
+    "canonical_name": "Co.opmart",
+    "default_category": "food"
+  },
+  {
+    "aliases": [
+      "circle k",
+      "circlek"
+    ],
+    "canonical_name": "Circle K",
+    "default_category": "food"
+  },
+  {
+    "aliases": [
+      "bach hoa xanh",
+      "bachhoaxanh"
+    ],
+    "canonical_name": "Bách Hóa Xanh",
+    "default_category": "food"
+  },
+  {
+    "aliases": [
+      "nha thuoc long chau",
+      "fpt long chau",
+      "long chau",
+      "nha thuoc fpt long chau"
+    ],
+    "canonical_name": "Nhà thuốc Long Châu",
+    "default_category": "health"
+  },
+  {
+    "aliases": [
+      "pharmacity"
+    ],
+    "canonical_name": "Pharmacity",
+    "default_category": "health"
+  },
+  {
+    "aliases": [
+      "nha thuoc an khang",
+      "an khang pharmacy",
+      "an khang"
+    ],
+    "canonical_name": "Nhà thuốc An Khang",
+    "default_category": "health"
+  },
+  {
+    "aliases": [
+      "dien may xanh",
+      "dienmayxanh"
+    ],
+    "canonical_name": "Điện Máy Xanh",
+    "default_category": "home"
+  },
+  {
+    "aliases": [
+      "the gioi di dong",
+      "thegioididong"
+    ],
+    "canonical_name": "Thế Giới Di Động",
+    "default_category": "home"
+  },
+  {
+    "aliases": [
+      "ikea"
+    ],
+    "canonical_name": "IKEA",
+    "default_category": "home"
+  },
+  {
+    "aliases": [
+      "evn ha noi",
+      "evn hn",
+      "evnhanoi",
+      "evn"
+    ],
+    "canonical_name": "EVN",
+    "default_category": "utilities"
+  },
+  {
+    "aliases": [
+      "vnpt"
+    ],
+    "canonical_name": "VNPT",
+    "default_category": "utilities"
+  },
+  {
+    "aliases": [
+      "viettel"
+    ],
+    "canonical_name": "Viettel",
+    "default_category": "utilities"
+  },
+  {
+    "aliases": [
+      "fpt telecom"
+    ],
+    "canonical_name": "FPT Telecom",
+    "default_category": "utilities"
+  },
+  {
+    "aliases": [
+      "fahasa",
+      "nha sach fahasa"
+    ],
+    "canonical_name": "Nhà sách Fahasa",
+    "default_category": "children"
+  },
+  {
+    "aliases": [
+      "truong mam non hoa sen"
+    ],
+    "canonical_name": "Trường Mầm Non Hoa Sen",
+    "default_category": "children"
+  },
+  {
+    "aliases": [
+      "concung",
+      "con cung"
+    ],
+    "canonical_name": "Con Cưng",
+    "default_category": "children"
+  },
+  {
+    "aliases": ["big c", "bigc"],
+    "canonical_name": "Big C",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["go!", "go big", "topsmarket", "top's market"],
+    "canonical_name": "GO!",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["aeon", "aeon mall", "aeon citimart"],
+    "canonical_name": "AEON",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["lotte mart", "lottemart"],
+    "canonical_name": "Lotte Mart",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["mm mega market", "mega market", "metro cash carry"],
+    "canonical_name": "MM Mega Market",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["family mart", "familymart"],
+    "canonical_name": "FamilyMart",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["gs25"],
+    "canonical_name": "GS25",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["ministop"],
+    "canonical_name": "Ministop",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["7 eleven", "7-eleven", "seven eleven"],
+    "canonical_name": "7-Eleven",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["highlands coffee", "highlands"],
+    "canonical_name": "Highlands Coffee",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["starbucks"],
+    "canonical_name": "Starbucks",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["the coffee house", "coffee house"],
+    "canonical_name": "The Coffee House",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["phuc long", "phúc long coffee tea"],
+    "canonical_name": "Phúc Long",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["trung nguyen", "trung nguyen legend"],
+    "canonical_name": "Trung Nguyên Legend",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["kfc"],
+    "canonical_name": "KFC",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["lotteria"],
+    "canonical_name": "Lotteria",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["jollibee"],
+    "canonical_name": "Jollibee",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["mcdonald", "mcdonald's", "mc donald"],
+    "canonical_name": "McDonald's",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["pizza hut"],
+    "canonical_name": "Pizza Hut",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["domino", "domino's pizza", "dominos pizza"],
+    "canonical_name": "Domino's Pizza",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["grabfood", "grab food"],
+    "canonical_name": "GrabFood",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["shopeefood", "shopee food", "now food", "now.vn"],
+    "canonical_name": "ShopeeFood",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["baemin"],
+    "canonical_name": "Baemin",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["gojek", "gojek food", "befood", "be food"],
+    "canonical_name": "Gojek",
+    "default_category": "food"
+  },
+  {
+    "aliases": ["nguyen kim", "nguyễn kim"],
+    "canonical_name": "Nguyễn Kim",
+    "default_category": "home"
+  },
+  {
+    "aliases": ["media mart", "mediamart"],
+    "canonical_name": "Media Mart",
+    "default_category": "home"
+  },
+  {
+    "aliases": ["pico"],
+    "canonical_name": "Pico",
+    "default_category": "home"
+  },
+  {
+    "aliases": ["the gioi noi that", "thegioinoithat"],
+    "canonical_name": "Thế Giới Nội Thất",
+    "default_category": "home"
+  },
+  {
+    "aliases": ["mobifone"],
+    "canonical_name": "MobiFone",
+    "default_category": "utilities"
+  },
+  {
+    "aliases": ["vietnamobile"],
+    "canonical_name": "Vietnamobile",
+    "default_category": "utilities"
+  },
+  {
+    "aliases": ["sctv"],
+    "canonical_name": "SCTV",
+    "default_category": "utilities"
+  },
+  {
+    "aliases": ["vtvcab"],
+    "canonical_name": "VTVcab",
+    "default_category": "utilities"
+  },
+  {
+    "aliases": ["k+", "k plus"],
+    "canonical_name": "K+",
+    "default_category": "utilities"
+  },
+  {
+    "aliases": ["vinschool"],
+    "canonical_name": "Vinschool",
+    "default_category": "children"
+  },
+  {
+    "aliases": ["bibo mart", "bibomart"],
+    "canonical_name": "Bibo Mart",
+    "default_category": "children"
+  },
+  {
+    "aliases": ["kids plaza", "kidsplaza"],
+    "canonical_name": "Kids Plaza",
+    "default_category": "children"
+  },
+  {
+    "aliases": ["vinmec"],
+    "canonical_name": "Vinmec",
+    "default_category": "health"
+  },
+  {
+    "aliases": ["fv hospital", "fv"],
+    "canonical_name": "FV Hospital",
+    "default_category": "health"
+  },
+  {
+    "aliases": ["tam anh", "benh vien tam anh"],
+    "canonical_name": "Bệnh viện Tâm Anh",
+    "default_category": "health"
+  },
+  {
+    "aliases": ["hong ngoc", "benh vien hong ngoc"],
+    "canonical_name": "Bệnh viện Hồng Ngọc",
+    "default_category": "health"
+  },
+  {
+    "aliases": ["guardian"],
+    "canonical_name": "Guardian",
+    "default_category": "health"
+  },
+  {
+    "aliases": ["watsons"],
+    "canonical_name": "Watsons",
+    "default_category": "health"
+  },
+  {
+    "aliases": ["medicare", "nha thuoc medicare"],
+    "canonical_name": "Medicare",
+    "default_category": "health"
+  }
+]

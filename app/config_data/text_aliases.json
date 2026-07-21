@@ -1,0 +1,63 @@
+{
+  "food": [
+    "cafe sáng",
+    "làm cốc trà sữa",
+    "ăn sáng nay",
+    "ăn vặt",
+    "cơm bụi",
+    "quán cơm",
+    "cà phê cóc",
+    "trà đá vỉa hè",
+    "chè thái",
+    "đồ ăn vặt",
+    "ăn quà vặt",
+    "cơm hộp văn phòng",
+    "gọi grab đồ ăn",
+    "đặt shopee food",
+    "mua đồ nhậu cuối tuần",
+    "đi ăn cưới",
+    "tiệc sinh nhật ăn uống"
+  ],
+  "home": [
+    "dọn nhà",
+    "sắm đồ nhà",
+    "sửa chữa nhà cửa",
+    "dọn vệ sinh nhà",
+    "thuê ô sin theo giờ",
+    "thuê giúp việc theo tháng",
+    "sửa chữa điện nước",
+    "mua đồ trang trí nhà cửa",
+    "mua nội thất phòng khách",
+    "sắm sửa phòng ngủ"
+  ],
+  "children": [
+    "đóng tiền học thêm",
+    "học phí tháng",
+    "học phí con cái",
+    "tiền học thêm cho con",
+    "mua đồ sơ sinh",
+    "mua tã bỉm cho bé",
+    "học năng khiếu cho con",
+    "đóng tiền học năng khiếu",
+    "mua đồng phục học sinh",
+    "mua sách vở đầu năm học"
+  ],
+  "utilities": [
+    "đóng cước mạng",
+    "thanh toán cước internet",
+    "cước 4g 5g hàng tháng",
+    "nạp tiền điện thoại di động",
+    "mua thẻ cào điện thoại",
+    "phí gửi xe chung cư hàng tháng",
+    "đổi bình gas tại nhà"
+  ],
+  "health": [
+    "đi bác sĩ",
+    "mua vitamin tổng hợp",
+    "khám sức khỏe tổng quát định kỳ",
+    "mua bảo hiểm sức khỏe",
+    "khám nha khoa định kỳ",
+    "đi khám phụ khoa định kỳ",
+    "tiêm vaccine phòng bệnh"
+  ]
+}

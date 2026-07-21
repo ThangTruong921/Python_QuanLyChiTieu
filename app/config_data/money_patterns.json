@@ -1,0 +1,8 @@
+{
+  "million_units": ["triệu", "trieu", "tr"],
+  "million_alias_units": ["củ", "cu"],
+  "million_alias_enabled": true,
+  "thousand_units": ["nghìn", "nghin", "ngàn", "ngan", "k"],
+  "currency_suffixes": ["đồng", "dong", "vnđ", "vnd", "đ"],
+  "connector_words": ["và", "va", "với", "voi", "+"]
+}
